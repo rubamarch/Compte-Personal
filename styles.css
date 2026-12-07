@@ -906,3 +906,12 @@ label.tp-row { flex-direction: row; align-items: center; gap: 12px; padding: 10p
 .tag.extra{background:#fef3c7;color:#92400e}
 @media (prefers-color-scheme: dark){.tag.extra{background:#451a03;color:#fcd34d}}
 .check.xtra{align-self:end;margin-bottom:10px}
+
+/* ---- categories arxivades ---- */
+.cfg-row .cbtns { display: flex; gap: 4px; align-items: center; }
+.carch { margin-top: 16px; border-top: 1px solid var(--border); padding-top: 12px; }
+.carch summary { cursor: pointer; font-weight: 600; font-size: 14px; color: var(--text-2); }
+.carch .carow { display: flex; align-items: center; gap: 10px; padding: 6px 0; }
+.carch .carow .pill { flex: 1; min-width: 0; }
+.cfg-row .ai { display: none; }
+@media (max-width: 899px) { .cfg-row .al { display: none; } .cfg-row .ai { display: block; } .cfg-row .cbtns { gap: 0; } }
